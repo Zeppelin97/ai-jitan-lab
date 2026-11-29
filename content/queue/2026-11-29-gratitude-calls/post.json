@@ -118,7 +118,8 @@
         "say": "お礼を言いそびれた人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 33.9
   },
   "experiment": {
     "id": "exp1-hook",
