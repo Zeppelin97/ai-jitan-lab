@@ -104,7 +104,8 @@
         "say": "人見知りの友だちに、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 25.5
   },
   "experiment": {
     "id": "exp1-hook",
