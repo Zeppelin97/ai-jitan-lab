@@ -113,7 +113,8 @@
         "say": "がんばり屋の同僚に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 27.3
   },
   "experiment": {
     "id": "exp1-hook",
