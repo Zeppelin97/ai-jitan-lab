@@ -110,7 +110,8 @@
         "say": "話し好きな人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 27.6
   },
   "experiment": {
     "id": "exp1-hook",
