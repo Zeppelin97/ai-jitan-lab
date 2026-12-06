@@ -110,7 +110,8 @@
         "say": "説明上手になりたい人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 30.5
   },
   "experiment": {
     "id": "exp1-hook",
