@@ -71,7 +71,7 @@
     "status": "approved",
     "notes": "2026-12-07 朝の報告でCEOが作成・審査（daily-run のAI工程が23回連続で異常終了しキュー0本のため）。APA が公開している論文PDF全文を取得し本文から数字を照合：実験1は学部生48人（コミュニティカレッジと私立大学から半数ずつ）、座る→ルームランナーで歩くの被験者内比較、GAU（物の別の使い道）は各4分。結果『81% improved their creative output when walking』『the average increase in creative output was around 60%』（→「約60%」「6割」「81%」）。創造性の定義は『appropriate novelty』（適切かつ参加者内で重ならない使い道）→「ほかの人と重ならない使えるアイデア」。CRA（収束的思考）は歩くと有意に低下（t(47)=-2.23, d=0.38）→「少し下がった」。実験2：歩いた後に座っても座り続けた人より多い（residual effect）。実験3：屋外歩行でも同様。所属はStanford University。『タイヤ』は論文中のGAUの例（tire）。『広げるのは歩いて、絞るのは座って』は結果からの推論として『良さそう』『研究をもとにした提案』と断定を避けた。限界（少人数・大学生中心・アイデアの数の測定で仕事の成果ではない）をキャプションに明記。誇張・診断・レッテル貼りなし、メンタル不調は扱わない、他者の画像なし（文字のみ）、PRなし、AI生成の写実画像なし。body は各90字以内、ハッシュタグ5個。表紙 title とリール hook は1行5字。"
   },
-  "status": "ready",
+  "status": "published",
   "reel": {
     "scenes": [
       {
@@ -120,8 +120,8 @@
     "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
   },
   "published": {
-    "media_id": null,
-    "at": null,
-    "permalink": null
+    "media_id": "18088201145710464",
+    "at": "2026-12-07T20:06:47.053040+09:00",
+    "permalink": "https://www.instagram.com/reel/DgpSF5Pxd9c/"
   }
 }
