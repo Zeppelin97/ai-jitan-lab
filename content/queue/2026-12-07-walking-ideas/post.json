@@ -110,7 +110,8 @@
         "say": "企画に悩む人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 26.7
   },
   "experiment": {
     "id": "exp1-hook",
