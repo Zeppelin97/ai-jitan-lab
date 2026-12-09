@@ -111,7 +111,8 @@
         "say": "会話が苦手な人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 26.1
   },
   "experiment": {
     "id": "exp1-hook",
