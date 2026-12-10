@@ -104,7 +104,8 @@
         "say": "集中したい人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 28.4
   },
   "experiment": {
     "id": "exp1-hook",
