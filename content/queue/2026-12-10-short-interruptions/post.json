@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-10-short-interruptions",
+  "scheduled_for": "2026-12-10",
+  "format": "reel",
+  "pillar": "職場の「なぜ？」（上司・同僚・会議）",
+  "keyword": "仕事 ミス 集中 中断",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "3秒の中断で\nミスが\n2倍に",
+      "subtitle": "ちょっとした中断の研究"
+    },
+    {
+      "type": "body",
+      "heading": "こんな経験ない？",
+      "body": "作業中に「ちょっといい？」と\n声をかけられて\nすぐ戻ったはずなのに\nどこまでやったか分からない。\nそれを確かめた研究があります。"
+    },
+    {
+      "type": "data",
+      "heading": "約3秒の中断のあと",
+      "big": "2倍",
+      "label": "手順を飛ばす・戻る\n「順番のミス」が\n2倍以上に増えた",
+      "note": "Altmann, Trafton & Hambrick, 2014"
+    },
+    {
+      "type": "body",
+      "heading": "どんな実験？",
+      "body": "大学生300人が\n7つの手順を順番に繰り返す\n作業をしました。\n途中で数文字を打つだけの\n短い中断を入れ、\n直後のミスを数えました。",
+      "note": "Altmann, Trafton & Hambrick, 2014"
+    },
+    {
+      "type": "body",
+      "heading": "4秒なら3倍以上",
+      "body": "約4秒の中断では\n順番のミスが3倍以上に。\n約3秒でも2倍以上でした。\n一方、各手順そのものの\n判断ミスは増えませんでした。",
+      "note": "Altmann, Trafton & Hambrick, 2014（実験1・2）"
+    },
+    {
+      "type": "body",
+      "heading": "対処法\n戻った直後を確認",
+      "body": "ミスが増えたのは\n中断の直後の1手だけでした。\n戻ったら前の手順を見直そう。\n声をかける側は\n区切りを待つのも手です。",
+      "note": "研究をもとにした提案"
+    },
+    {
+      "type": "cta",
+      "title": "よく声を\nかけられる人に\n送ってね",
+      "body": "当てはまる人に送ってね\n毎日20時に心理学で解説中"
+    }
+  ],
+  "caption": "仕事のミスは、ほんの数秒の中断でも増える？ 作業中の「ちょっといい？」と集中の関係を心理学の研究で解説。\n\nミシガン州立大学などの実験では、大学生300人が7つの手順を順番に繰り返す作業をし、途中で数文字を打つだけの短い中断を入れられました。約4秒の中断の直後は、手順を飛ばしたり戻ったりする「順番のミス」が中断のない時の3倍以上に、約3秒（平均2.8秒）の中断でも2倍以上に増えました（Altmann, Trafton & Hambrick, 2014）。\n\n一方で、各手順そのものの判断ミスは増えず、ミスが増えたのは中断の直後の1手だけでした。\n\nただし、これは実験室での作業で、ミスの割合も2%前後から4〜6%程度への変化です。仕事全体のミスが2倍になるという意味ではありません。「戻ったら前の手順を見直す」「声をかけるのは区切りで」は研究をもとにした提案です。\n\nよく声をかけられる人に送ってね。保存して見返してね。",
+  "hashtags": [
+    "#心理学",
+    "#仕事術",
+    "#集中力",
+    "#ケアレスミス",
+    "#職場の人間関係"
+  ],
+  "alt_text": "ちょっとした中断と仕事のミスの関係を研究で解説。大学生300人が7つの手順を順番に繰り返す作業で、約4秒の中断の直後は順番のミスが3倍以上、約3秒（平均2.8秒）でも2倍以上に増えた（Altmann, Trafton & Hambrick, 2014）。各手順の判断ミスは増えず、増えたのは中断直後の1手だけ。対処法は戻ったら前の手順を見直すこと、声をかける側は区切りを待つこと。",
+  "sources": [
+    "Altmann, E. M., Trafton, J. G., & Hambrick, D. Z. (2014). Momentary interruptions can derail the train of thought. Journal of Experimental Psychology: General, 143(1), 215–226. https://doi.org/10.1037/a0030986",
+    "https://www.interruptions.net/literature/Altmann-JExpPsycholGen14.pdf"
+  ],
+  "is_pr": false,
+  "ai_label_required": false,
+  "compliance": {
+    "status": "approved",
+    "notes": "2026-12-10 朝の報告でCEOが作成・審査（daily-run のAI工程が26回連続で異常終了しキュー0本のため）。著者の研究室サイトが公開している論文PDF全文を取得し本文から数字を照合：参加者はミシガン州立大学の学部生、実験1は2群各100人・実験2は100人の計300人（→「大学生300人」。所属は Michigan State University と Naval Research Laboratory のため「ミシガン州立大学などの実験」）。課題 UNRAVEL は7つの手順を順番に行う（『all seven steps』）。中断は文字を打つだけ（実験1は4文字、実験2は2文字）。要旨『Interruptions averaging 4.4 s long tripled the rate of sequence errors』『Interruptions averaging 2.8 s long… doubled the rate of sequence errors』、結果『more than a factor of 3 in Experiment 1 (5.8% vs. 1.8%) and more than a factor of 2 in Experiment 2 (4.3% vs. 2.0%)』（→「約4秒で3倍以上」「約3秒（平均2.8秒）で2倍以上」「2%前後から4〜6%程度」）。『Nonsequence errors showed no interruption effects』（→各手順の判断ミスは増えず）、『interruption effects were limited to Position 1』（→直後の1手だけ）。「3秒」は2.8秒の丸めでキャプションに平均2.8秒と明記。対処法は論文の提案ではないため『研究をもとにした提案』と明記し、論文で効果が確かめられなかった「指で押さえる」などの外部の目印は書かない。限界（実験室の作業・割合の変化幅・仕事全体のミスではない）をキャプションに明記。誇張・診断・レッテル貼りなし、話しかける人を責める表現なし、メンタル不調は扱わない、他者の画像なし（文字のみ）、PRなし、AI生成の写実画像なし。body は各90字以内、ハッシュタグ5個。表紙 title とリール hook は1行6字以内。"
+  },
+  "status": "ready",
+  "reel": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "3秒の中断で\nミスが\n2倍に",
+        "chip": "ちょっとした中断の研究",
+        "say": "たった3秒の中断で、ミスが2倍に。"
+      },
+      {
+        "kind": "data",
+        "heading": "約3秒の中断の直後",
+        "count_to": 2,
+        "suffix": "倍",
+        "text": "順番のミスが\n2倍以上に",
+        "note": "Altmann et al., 2014",
+        "say": "大学生300人が、7つの手順を順番に繰り返す作業をしました。数文字を打つだけの約3秒の中断のあとは、手順を飛ばすなどのミスが2倍以上に増えました。"
+      },
+      {
+        "kind": "text",
+        "heading": "約4秒なら",
+        "text": "順番のミスが\n3倍以上に",
+        "note": "Altmann et al., 2014",
+        "say": "約4秒の中断では、3倍以上になりました。ミスが増えたのは、中断の直後だけでした。"
+      },
+      {
+        "kind": "text",
+        "heading": "対処法",
+        "text": "戻ったら\n前の手順を\n見直そう",
+        "note": "研究をもとにした提案",
+        "say": "作業に戻ったら、前の手順を見直しましょう。声をかける側は、区切りを待つのも手です。"
+      },
+      {
+        "kind": "cta",
+        "text": "集中したい人に\n送ってあげて",
+        "sub": "職場の「なぜ？」を\n毎日20時に心理学で解説",
+        "say": "集中したい人に、送ってあげてね。"
+      }
+    ],
+    "engine": "voicevox"
+  },
+  "experiment": {
+    "id": "exp1-hook",
+    "variant": "C",
+    "closing": "share",
+    "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
+  },
+  "published": {
+    "media_id": null,
+    "at": null,
+    "permalink": null
+  }
+}
