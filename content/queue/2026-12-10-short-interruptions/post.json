@@ -65,7 +65,7 @@
     "status": "approved",
     "notes": "2026-12-10 朝の報告でCEOが作成・審査（daily-run のAI工程が26回連続で異常終了しキュー0本のため）。著者の研究室サイトが公開している論文PDF全文を取得し本文から数字を照合：参加者はミシガン州立大学の学部生、実験1は2群各100人・実験2は100人の計300人（→「大学生300人」。所属は Michigan State University と Naval Research Laboratory のため「ミシガン州立大学などの実験」）。課題 UNRAVEL は7つの手順を順番に行う（『all seven steps』）。中断は文字を打つだけ（実験1は4文字、実験2は2文字）。要旨『Interruptions averaging 4.4 s long tripled the rate of sequence errors』『Interruptions averaging 2.8 s long… doubled the rate of sequence errors』、結果『more than a factor of 3 in Experiment 1 (5.8% vs. 1.8%) and more than a factor of 2 in Experiment 2 (4.3% vs. 2.0%)』（→「約4秒で3倍以上」「約3秒（平均2.8秒）で2倍以上」「2%前後から4〜6%程度」）。『Nonsequence errors showed no interruption effects』（→各手順の判断ミスは増えず）、『interruption effects were limited to Position 1』（→直後の1手だけ）。「3秒」は2.8秒の丸めでキャプションに平均2.8秒と明記。対処法は論文の提案ではないため『研究をもとにした提案』と明記し、論文で効果が確かめられなかった「指で押さえる」などの外部の目印は書かない。限界（実験室の作業・割合の変化幅・仕事全体のミスではない）をキャプションに明記。誇張・診断・レッテル貼りなし、話しかける人を責める表現なし、メンタル不調は扱わない、他者の画像なし（文字のみ）、PRなし、AI生成の写実画像なし。body は各90字以内、ハッシュタグ5個。表紙 title とリール hook は1行6字以内。"
   },
-  "status": "ready",
+  "status": "published",
   "reel": {
     "scenes": [
       {
@@ -114,8 +114,8 @@
     "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
   },
   "published": {
-    "media_id": null,
-    "at": null,
-    "permalink": null
+    "media_id": "18221985484361620",
+    "at": "2026-12-10T20:05:46.762029+09:00",
+    "permalink": "https://www.instagram.com/reel/DgxAXEAxWlp/"
   }
 }
