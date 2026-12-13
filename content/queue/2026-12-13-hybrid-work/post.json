@@ -104,7 +104,8 @@
         "say": "働き方に悩む人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 33.8
   },
   "experiment": {
     "id": "exp1-hook",
