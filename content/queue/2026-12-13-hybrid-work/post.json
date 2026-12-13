@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-13-hybrid-work",
+  "scheduled_for": "2026-12-13",
+  "format": "reel",
+  "pillar": "職場の「なぜ？」（上司・同僚・会議）",
+  "keyword": "在宅勤務 離職 働き方",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "週2日の\n在宅で\n離職が\n3分の1減",
+      "subtitle": "1,612人の働き方実験"
+    },
+    {
+      "type": "body",
+      "heading": "在宅だとサボる？",
+      "body": "在宅勤務は成果が落ちる、\nという声もあります。\n本当にそうなのか、\n大きな会社で\nくじ引きのように\n確かめた実験があります。"
+    },
+    {
+      "type": "data",
+      "heading": "週2日の在宅を選べる人は",
+      "big": "33%",
+      "label": "半年間の離職が\n約3分の1減った\n（7.2%→4.8%）",
+      "note": "Bloom, Han & Liang, 2024"
+    },
+    {
+      "type": "body",
+      "heading": "どんな実験？",
+      "body": "中国の旅行IT企業の社員\n1,612人を誕生日の\n奇数・偶数で2組に分け、\n片方だけ水・金に\n在宅を選べるようにして\n半年間くらべました。",
+      "note": "Bloom, Han & Liang, 2024"
+    },
+    {
+      "type": "body",
+      "heading": "成果は変わらず",
+      "body": "その後2年間の評価や\n昇進に差は見られず、\nエンジニアが書いた\nコードの量も同じでした。\n仕事の満足度は\n少し上がりました。",
+      "note": "Bloom, Han & Liang, 2024"
+    },
+    {
+      "type": "body",
+      "heading": "上司の予想も変化",
+      "body": "管理職は実験前、在宅で\n生産性が平均2.6%下がると\n予想していましたが、\n実験後は平均1.0%上がる\nという見方に変わりました。",
+      "note": "Bloom, Han & Liang, 2024"
+    },
+    {
+      "type": "cta",
+      "title": "働き方に\n悩む人に\n送ってね",
+      "body": "当てはまる人に送ってね\n毎日20時に心理学で解説中"
+    }
+  ],
+  "caption": "在宅勤務で成果は落ちる？ 週2日の在宅勤務と離職・評価の関係を、大規模な実験で解説。\n\n中国の旅行IT企業 Trip.com で、大卒の社員1,612人（エンジニア・マーケティング・財務など）を誕生日の奇数・偶数で2組に分け、片方だけ「水曜と金曜は在宅を選べる」ようにして半年間（2021年8月〜2022年1月）くらべました。在宅を選べた組は、半年間の離職率が7.2%から4.8%へと約3分の1（33%）減り、仕事の満足度も少し上がりました。離職の減り方は、管理職ではない社員と女性の社員で特にはっきりしていました（Bloom, Han & Liang, 2024, Nature）。\n\n一方で、その後2年間の人事評価や昇進に差は見られず、エンジニアが書いたコードの量も変わりませんでした。管理職は実験前「在宅で生産性が平均2.6%下がる」と予想していましたが、実験後は「平均1.0%上がる」という見方に変わりました。\n\nただし、これは中国の1社・大卒の社員・週2日の在宅を「選べる」条件での結果で、どんな仕事や会社でも同じとは限りません。完全在宅の話でもありません。なお共著者の1人は Trip.com の共同創業者で、論文で開示されています（研究資金は同社から受けていないと記載）。\n\n働き方に悩む人に送ってね。保存して見返してね。",
+  "hashtags": [
+    "#心理学",
+    "#在宅勤務",
+    "#リモートワーク",
+    "#働き方",
+    "#職場の悩み"
+  ],
+  "alt_text": "週2日の在宅勤務と離職の関係を研究で解説。中国の旅行IT企業の社員1,612人を誕生日の奇数・偶数で2組に分け、片方だけ水・金に在宅を選べるようにした半年間の実験で、離職率が7.2%から4.8%へ約3分の1減り、満足度も少し上がった（Bloom, Han & Liang, 2024, Nature）。その後2年間の評価や昇進、エンジニアのコードの量に差は見られなかった。管理職の予想は実験前の生産性2.6%低下から実験後は1.0%上昇に変わった。",
+  "sources": [
+    "Bloom, N., Han, R., & Liang, J. (2024). Hybrid working from home improves retention without damaging performance. Nature, 630, 920–925. https://doi.org/10.1038/s41586-024-07500-2",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208135/"
+  ],
+  "is_pr": false,
+  "ai_label_required": false,
+  "compliance": {
+    "status": "approved",
+    "notes": "2026-12-13 朝の報告でCEOが作成・審査（daily-run のAI工程が31回連続で異常終了しキュー0本のため）。Nature のオープンアクセス論文（CC BY 4.0）の全文を NCBI の公式 API（efetch, PMC11208135）で取得し本文から数字を照合：要旨『six-month randomized control trial … on 1,612 employees in a Chinese technology company in 2021–2022』『reduced quit rates by one-third』『did not affect performance grades over the next two years of reviews』『no evidence for a difference in promotions』『no effect on the lines of code written by computer-engineer employees』『395 managers … from a perceived negative effect (−2.6% on average) … to a perceived positive one (+1.0%)』。本文『August 2021 to January 2022』『graduate employees in the Airfare and IT divisions … Trip.com』『randomized by even or odd birthdays into the option to WFH on Wednesday and Friday』『reduce attrition … by 2.4%, which against the control-group base of 7.2% was a one-third (33%) reduction (mean control = 7.20, mean treat = 4.80)』『work satisfaction scores improved (7.84 vs 8.19)』（→「少し上がった」）。下位群で有意だったのは非管理職（p=0.026）と女性（p=0.017）、通勤の長い人は p=0.062 のため書かない。在宅は義務ではなく「選べる」条件（option）のため『在宅を選べる』と表記。33%は相対的な減少で、絶対値（7.2%→4.8%）をスライドとキャプションに併記。成果の評価は『差は見られず』（同等性検定の帰無結果）と表記し『成果が上がった』とは書かない。限界（中国の1社・大卒社員・週2日・完全在宅ではない）と利益相反（Liang 氏は Trip.com の共同創業者・会長で株式を保有、同社からの研究資金なし、と論文の Competing interests に記載）をキャプションに明記。誇張（証明・必ず）なし、診断・レッテル貼りなし、出社派・管理職を攻撃する表現なし、メンタル不調は扱わない、他者の画像なし（文字のみ）、PRなし、AI生成の写実画像なし。body は各90字以内・1行17字以内、data の label は1行15字以内、表紙 title とリール hook は1行7字以内、ハッシュタグ5個。直近は 12/10 職場・12/11 認知バイアス・12/12 人間関係で、今回は職場（型C 意外な数字型）。在宅勤務・Bloom 氏の研究は過去の投稿で未使用。"
+  },
+  "status": "ready",
+  "reel": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "週2日の\n在宅で\n離職が\n3分の1減",
+        "chip": "1,612人の働き方実験",
+        "say": "週2日の在宅勤務で、離職が3分の1減った。"
+      },
+      {
+        "kind": "data",
+        "heading": "週2日の在宅を選べると",
+        "count_to": 33,
+        "suffix": "%",
+        "text": "半年間の離職が\n約3分の1減った",
+        "note": "Bloom et al., 2024",
+        "say": "中国のIT企業の社員1,612人を2組に分け、片方だけ水曜と金曜に在宅を選べるようにしました。半年間の離職率は、7.2%から4.8%に減りました。"
+      },
+      {
+        "kind": "text",
+        "heading": "成果は？",
+        "text": "2年間の評価や\n昇進に差は\n見られなかった",
+        "note": "Bloom et al., 2024",
+        "say": "その後2年間の評価や昇進に、差は見られませんでした。在宅で成果が落ちると予想していた管理職も、実験後は見方を変えました。"
+      },
+      {
+        "kind": "text",
+        "heading": "ただし",
+        "text": "中国の1社の\n結果です",
+        "note": "完全在宅の話ではありません",
+        "say": "ただし、これは中国の1つの会社での結果です。どの職場でも同じとは限りません。"
+      },
+      {
+        "kind": "cta",
+        "text": "働き方に\n悩む人に\n送ってあげて",
+        "sub": "職場の「なぜ？」を\n毎日20時に心理学で解説",
+        "say": "働き方に悩む人に、送ってあげてね。"
+      }
+    ],
+    "engine": "voicevox"
+  },
+  "experiment": {
+    "id": "exp1-hook",
+    "variant": "C",
+    "closing": "share",
+    "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
+  }
+}
