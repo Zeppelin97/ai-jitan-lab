@@ -65,7 +65,7 @@
     "status": "approved",
     "notes": "2026-12-13 朝の報告でCEOが作成・審査（daily-run のAI工程が31回連続で異常終了しキュー0本のため）。Nature のオープンアクセス論文（CC BY 4.0）の全文を NCBI の公式 API（efetch, PMC11208135）で取得し本文から数字を照合：要旨『six-month randomized control trial … on 1,612 employees in a Chinese technology company in 2021–2022』『reduced quit rates by one-third』『did not affect performance grades over the next two years of reviews』『no evidence for a difference in promotions』『no effect on the lines of code written by computer-engineer employees』『395 managers … from a perceived negative effect (−2.6% on average) … to a perceived positive one (+1.0%)』。本文『August 2021 to January 2022』『graduate employees in the Airfare and IT divisions … Trip.com』『randomized by even or odd birthdays into the option to WFH on Wednesday and Friday』『reduce attrition … by 2.4%, which against the control-group base of 7.2% was a one-third (33%) reduction (mean control = 7.20, mean treat = 4.80)』『work satisfaction scores improved (7.84 vs 8.19)』（→「少し上がった」）。下位群で有意だったのは非管理職（p=0.026）と女性（p=0.017）、通勤の長い人は p=0.062 のため書かない。在宅は義務ではなく「選べる」条件（option）のため『在宅を選べる』と表記。33%は相対的な減少で、絶対値（7.2%→4.8%）をスライドとキャプションに併記。成果の評価は『差は見られず』（同等性検定の帰無結果）と表記し『成果が上がった』とは書かない。限界（中国の1社・大卒社員・週2日・完全在宅ではない）と利益相反（Liang 氏は Trip.com の共同創業者・会長で株式を保有、同社からの研究資金なし、と論文の Competing interests に記載）をキャプションに明記。誇張（証明・必ず）なし、診断・レッテル貼りなし、出社派・管理職を攻撃する表現なし、メンタル不調は扱わない、他者の画像なし（文字のみ）、PRなし、AI生成の写実画像なし。body は各90字以内・1行17字以内、data の label は1行15字以内、表紙 title とリール hook は1行7字以内、ハッシュタグ5個。直近は 12/10 職場・12/11 認知バイアス・12/12 人間関係で、今回は職場（型C 意外な数字型）。在宅勤務・Bloom 氏の研究は過去の投稿で未使用。"
   },
-  "status": "ready",
+  "status": "published",
   "reel": {
     "scenes": [
       {
@@ -112,5 +112,10 @@
     "variant": "C",
     "closing": "share",
     "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
+  },
+  "published": {
+    "media_id": "18202867252388701",
+    "at": "2026-12-13T20:06:20.962649+09:00",
+    "permalink": "https://www.instagram.com/reel/Dg4uziBApkx/"
   }
 }
