@@ -110,7 +110,8 @@
         "say": "自分の意見に自信がある人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 28.6
   },
   "experiment": {
     "id": "exp1-hook",
