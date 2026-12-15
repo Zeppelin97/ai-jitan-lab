@@ -110,7 +110,8 @@
         "say": "最近会えていない人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 31.3
   },
   "experiment": {
     "id": "exp1-hook",
