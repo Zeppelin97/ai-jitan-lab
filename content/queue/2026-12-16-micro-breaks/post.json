@@ -104,7 +104,8 @@
         "say": "休めない同僚に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 28.2
   },
   "experiment": {
     "id": "exp1-hook",
