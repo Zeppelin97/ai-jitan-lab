@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-16-micro-breaks",
+  "scheduled_for": "2026-12-16",
+  "format": "reel",
+  "pillar": "職場の「なぜ？」（上司・同僚・会議）",
+  "keyword": "仕事 休憩 疲れ 心理学",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "10分以内の\n休憩で\n疲れが\n減る",
+      "subtitle": "2,335人の研究まとめ"
+    },
+    {
+      "type": "body",
+      "heading": "休むと遅れる？",
+      "body": "忙しい日ほど\n休憩を飛ばして\n働き続けてしまう。\n短い休憩の効果を\nまとめた研究があります。"
+    },
+    {
+      "type": "data",
+      "heading": "休憩の長さは",
+      "big": "10分",
+      "label": "10分以内の小休憩で\n元気が増え\n疲れが減った",
+      "note": "Albulescu et al., 2022"
+    },
+    {
+      "type": "body",
+      "heading": "どんな研究？",
+      "body": "22の実験、合計2,335人の\nデータをまとめた\nメタ分析。会社員や\n学生が作業の合間に\n10分以内の休憩を\nとった場合をくらべた。",
+      "note": "Albulescu et al., 2022"
+    },
+    {
+      "type": "body",
+      "heading": "ただし成果は",
+      "body": "成果全体では\nはっきりした差はなかった。\n単純作業では上がったが\n頭を使う作業では\n上がらなかった。\n休憩が長いほど効果大。",
+      "note": "Albulescu et al., 2022"
+    },
+    {
+      "type": "body",
+      "heading": "対処法\n疲れたら手を止める",
+      "body": "疲れを感じたら\n数分でいいので\n作業から離れよう。\n頭を使う仕事のあとは\n長めの休憩も検討。",
+      "note": "研究をもとにした提案"
+    },
+    {
+      "type": "cta",
+      "title": "休めない\n同僚に\n送ってね",
+      "body": "当てはまる人に送ってね\n毎日20時に心理学で解説中"
+    }
+  ],
+  "caption": "短い休憩は意味がある？ 10分以内の小休憩の効果を心理学の研究で解説。\n\nルーマニアの研究チームは、作業の合間に10分以内の休憩をとる効果を調べた22の実験・合計2,335人のデータをまとめて分析しました（メタ分析）。その結果、小休憩をとると元気（活力）が増え、疲れが減るという、小さいながらはっきりした効果が見られました（Albulescu et al., 2022）。\n\n一方で、仕事の成果全体では、はっきりした差は出ませんでした。作業の種類別に見ると、事務のような単純作業やアイデアを出す作業では成果が上がりましたが、頭を使う難しい作業では上がりませんでした（単純作業の結果は2つの研究だけなので慎重に見る必要があります）。休憩が長いほど成果が上がる傾向もあり、著者は「消耗の大きい作業からの回復には10分より長い休憩が必要かもしれない」と述べています。\n\n元気や疲れは本人の自己評価で、研究の数も多くはありません。「疲れたら手を止める」は研究をもとにした提案です。\n\n休めない同僚に送ってね。保存して見返してね。",
+  "hashtags": [
+    "#心理学",
+    "#休憩",
+    "#仕事術",
+    "#働き方",
+    "#職場の悩み"
+  ],
+  "alt_text": "10分以内の休憩で疲れが減ることを研究で解説。22の実験・2,335人をまとめたメタ分析で、作業の合間に10分以内の小休憩をとると元気が増え疲れが減った（Albulescu et al., 2022）。ただし成果全体でははっきりした差がなく、単純作業では上がったが頭を使う作業では上がらなかった。休憩が長いほど成果の効果は大きかった。対処法は疲れたら数分でも作業から離れること。",
+  "sources": [
+    "Albulescu, P., Macsinga, I., Rusu, A., Sulea, C., Bodnaru, A., & Tulbure, B. T. (2022). \"Give me a break!\" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance. PLOS ONE, 17(8), e0272460. https://doi.org/10.1371/journal.pone.0272460",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/"
+  ],
+  "is_pr": false,
+  "ai_label_required": false,
+  "compliance": {
+    "status": "approved",
+    "notes": "2026-12-16 朝の報告でCEOが作成・審査（daily-run のAI工程が37回連続で異常終了し、キュー0本のため）。Albulescu et al.（2022, PLOS ONE 17(8), e0272460, CC BY）の全文を NCBI の公式 API（E-utilities, PMC9432722）で取得して照合：19 records → 22 independent study samples（N = 2335）、micro-breaks は『10 minutes or shorter』と定義、vigor d = .36（k=9, n=913, p<.001）・fatigue d = .35（k=9, n=803, p<.001）『statistically significant but small』→『小さいながらはっきりした効果』。overall performance d = .16, p = .116（有意でない）→『成果全体でははっきりした差はなかった』。作業別：cognitive d = −.09（n.s.）→『頭を使う作業では上がらなかった』、creative d = .38（p=.006）、clerical d = .56（p=.047、2研究のみ・著者が慎重に解釈と明記）→キャプションに明記。meta-regression『the longer the break, the greater the boost was on performance』→『休憩が長いほど効果大』。著者結論『recovering from highly depleting tasks may need more than 10-minute breaks』を引用。参加者は学生11研究・社員10研究、平均31.2歳、所属は West University of Timișoara（→『ルーマニアの研究チーム』）。限界（研究数が少ない・元気と疲れは自己評価）をキャプションに明記。誇張（証明・必ず）なし、『成果が上がる』とは書かない。診断・レッテル貼りなし、個人・職業への攻撃なし、メンタル不調は扱わない。文字のみで他者の画像なし。PRなし。AI生成の写実画像なし。body は各90字以内・1行17字以内、data の label は1行15字以内（最長『10分以内の小休憩で』10字）、big は3字、表紙 title とリール hook は1行7字以内（最長『10分以内の』6字）、ハッシュタグ5個。直近は認知バイアス（12/14）・人間関係（12/15）のため職場。過去の職場の投稿（中断・歩行・在宅など）とは研究者・主張が別。型は A→B→C の順で C（意外な数字型）。"
+  },
+  "status": "ready",
+  "reel": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "10分以内の\n休憩で\n疲れが\n減る",
+        "chip": "2,335人の研究まとめ",
+        "say": "10分以内の短い休憩で、疲れが減る。"
+      },
+      {
+        "kind": "data",
+        "heading": "10分以内の休憩で",
+        "count_to": 10,
+        "suffix": "分",
+        "text": "元気が増えて\n疲れが減った",
+        "note": "Albulescu et al., 2022",
+        "say": "22の実験、2,335人をまとめた分析では、作業の合間に10分以内の休憩をとると、元気が増えて、疲れが減っていました。"
+      },
+      {
+        "kind": "text",
+        "heading": "ただし成果は",
+        "text": "頭を使う作業では\n上がらなかった",
+        "note": "Albulescu et al., 2022",
+        "say": "ただし、仕事の成果全体では、はっきりした差はありませんでした。単純な作業では上がりましたが、頭を使う作業では上がりませんでした。"
+      },
+      {
+        "kind": "text",
+        "heading": "対処法",
+        "text": "疲れたら\n数分でも\n手を止める",
+        "note": "研究をもとにした提案",
+        "say": "疲れを感じたら、数分でいいので作業から離れましょう。"
+      },
+      {
+        "kind": "cta",
+        "text": "休めない\n同僚に\n送ってあげて",
+        "sub": "職場の「なぜ？」を\n毎日20時に心理学で解説",
+        "say": "休めない同僚に、送ってあげてね。"
+      }
+    ],
+    "engine": "voicevox"
+  },
+  "experiment": {
+    "id": "exp1-hook",
+    "variant": "C",
+    "closing": "share",
+    "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
+  }
+}
