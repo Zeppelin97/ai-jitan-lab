@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-17-optimism-bias",
+  "scheduled_for": "2026-12-17",
+  "format": "reel",
+  "pillar": "自分の心のクセ（認知バイアス）",
+  "keyword": "楽観バイアス 自分は大丈夫 心理",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "なぜ自分だけは\n大丈夫と思う？",
+      "subtitle": "良い知らせに偏る心"
+    },
+    {
+      "type": "body",
+      "heading": "自分は大丈夫？",
+      "body": "事故や病気の話を聞いても\n「自分は平気」と\n思ってしまう。\nその理由を調べた\n実験があります。"
+    },
+    {
+      "type": "data",
+      "heading": "良い知らせほど",
+      "big": "79%",
+      "label": "の人が\n悪い知らせより\n良い知らせで\n考えを大きく変えた",
+      "note": "Sharot et al., 2011"
+    },
+    {
+      "type": "body",
+      "heading": "どんな実験？",
+      "body": "19人が80種類の\n悪い出来事の確率を予想。\n平均の確率を見せて\nもう一度予想させると\n良い知らせの修正は平均11.2\n悪い知らせは7.7ポイント。",
+      "note": "Sharot et al., 2011"
+    },
+    {
+      "type": "body",
+      "heading": "ただし反論も",
+      "body": "参加者は19人と少ない。\n別の研究チームは\n測り方による見かけの差で\n5つの実験で\n偏りは見られないと反論。",
+      "note": "Shah et al., 2016"
+    },
+    {
+      "type": "body",
+      "heading": "対処法\n悪い数字を書き出す",
+      "body": "都合の悪い情報ほど\n聞き流しやすいかも。\n大事な場面では\n悪い数字もメモして\nあとで見直そう。",
+      "note": "研究をもとにした提案"
+    },
+    {
+      "type": "cta",
+      "title": "楽観的な\n友だちに\n送ってね",
+      "body": "当てはまる人に送ってね\n毎日20時に心理学で解説中"
+    }
+  ],
+  "caption": "なぜ「自分だけは大丈夫」と思ってしまうのか？ 楽観バイアスを心理学の研究で解説。\n\nロンドン大学（UCL）の研究チームは、19人に強盗や病気など80種類の悪い出来事が自分に起こる確率を予想してもらい、そのあと「平均的な人に起こる確率」を見せて、もう一度予想してもらいました。すると、平均が自分の予想より低かった（良い知らせ）ときは予想を平均11.2ポイント修正したのに、平均が高かった（悪い知らせ）ときの修正は7.7ポイントにとどまりました。この傾向は参加者の79%に見られ、見せた数字の覚えやすさには差がありませんでした（Sharot et al., 2011）。\n\nただし、参加者は19人と少なく、別の研究チームは「この差は測り方による見かけのもので、5つの実験で楽観的な偏りは見られなかった」と反論しています（Shah et al., 2016）。結論はまだ分かれています。\n\n「悪い数字もメモして見直す」は研究をもとにした提案です。\n\n楽観的な友だちに送ってね。保存して見返してね。",
+  "hashtags": [
+    "#心理学",
+    "#楽観バイアス",
+    "#認知バイアス",
+    "#思い込み",
+    "#心理学で解説"
+  ],
+  "alt_text": "なぜ自分だけは大丈夫と思うのかを研究で解説。19人が80種類の悪い出来事の確率を予想し、平均の確率を見たあと予想し直す実験で、良い知らせの修正は平均11.2ポイント、悪い知らせは7.7ポイントで、79%の人が良い知らせでより大きく考えを変えた（Sharot et al., 2011）。ただし別の研究チームは測り方による見かけの差だと反論している（Shah et al., 2016）。対処法は悪い数字もメモして見直すこと。",
+  "sources": [
+    "Sharot, T., Korn, C. W., & Dolan, R. J. (2011). How unrealistic optimism is maintained in the face of reality. Nature Neuroscience, 14(11), 1475-1479. https://doi.org/10.1038/nn.2949",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3204264/",
+    "Shah, P., Harris, A. J. L., Bird, G., Catmur, C., & Hahn, U. (2016). A pessimistic view of optimistic belief updating. Cognitive Psychology, 90, 71-127. https://doi.org/10.1016/j.cogpsych.2016.05.004"
+  ],
+  "is_pr": false,
+  "ai_label_required": false,
+  "compliance": {
+    "status": "approved",
+    "notes": "2026-12-17 朝の報告でCEOが作成・審査（daily-run のAI工程が39回連続で異常終了し、キュー0本のため）。Sharot, Korn & Dolan（2011, Nat Neurosci 14(11):1475-9, Wellcome Trust の著者原稿・PMC3204264）の全文を NCBI の公式 API（E-utilities efetch）で取得して照合：『Twenty healthy right-handed participants … leaving nineteen participants (age range 19–27, 8 females)』、UCL の被験者プール→『ロンドン大学（UCL）の研究チーム』『19人』。『80 different types of adverse life events (e.g. Alzheimer’s disease, robbery)』→『強盗や病気など80種類』。『mean absolute update … = 11.2 … relative to … (update = 7.7, t(18) = 4.4, P < 0.001)』→『平均11.2ポイント／7.7ポイント』（確率の%を単位とするため『ポイント』と表記）。『This robust effect was observed in 79% of the participants』→『79%』。リールの『約3割小さかった』は (11.2−7.7)÷11.2＝約31%から。『Participants remembered information … equally well』→『覚えやすさには差がなかった』。反論論文 Shah et al.（2016, Cogn Psychol 90:71-127, PMID 27542765）の要旨を PubMed の公式 API で確認：『this pattern of results is a statistical artifact』『Applying these analyses to five experiments shows no evidence of optimistic updating』→『測り方による見かけのもの・5つの実験で偏りは見られなかった』とスライドとキャプションに明記し、『結論はまだ分かれている』と書いた。誇張（証明・必ず・全員）なし、『脳が〜する』と断定せず fMRI の結果には触れない（表紙の副題は『脳』と断定すると誇張になるため『良い知らせに偏る心』とした）。診断・レッテル貼りなし、病名は例示のみで病気を扱わない、メンタル不調は扱わない。文字のみで他者の画像なし。PRなし。AI生成の写実画像なし。body は各90字以内・1行17字以内、data の label は1行15字以内、big は3字、表紙 title とリール hook は1行7字以内（『なぜ自分だけは』7字・『大丈夫と思う？』7字）、ハッシュタグ5個。直近は人間関係（12/15）・職場（12/16）のため認知バイアス。過去の認知バイアスの投稿（偏りの盲点・選択盲など）とは研究者・主張が別。型は A→B→C の順で A（なぜ型）。"
+  },
+  "status": "ready",
+  "reel": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "なぜ自分だけは\n大丈夫と思う？",
+        "chip": "良い知らせに偏る心",
+        "say": "なぜ人は、自分だけは大丈夫と思ってしまうのか。"
+      },
+      {
+        "kind": "data",
+        "heading": "良い知らせほど",
+        "count_to": 79,
+        "suffix": "%",
+        "text": "の人が\n考えを大きく\n変えた",
+        "note": "Sharot et al., 2011",
+        "say": "悪い出来事が起こる確率を予想し直す実験で、79パーセントの人が、悪い知らせより良い知らせのときに、考えを大きく変えていました。"
+      },
+      {
+        "kind": "text",
+        "heading": "悪い知らせの修正は",
+        "text": "約3割\n小さかった",
+        "note": "Sharot et al., 2011",
+        "say": "悪い知らせのときの修正は、良い知らせのときより約3割小さかったのです。ただし、測り方の問題だという反論もあります。"
+      },
+      {
+        "kind": "text",
+        "heading": "対処法",
+        "text": "悪い数字も\nメモして\n見直す",
+        "note": "研究をもとにした提案",
+        "say": "大事な場面では、都合の悪い数字もメモして、あとで見直しましょう。"
+      },
+      {
+        "kind": "cta",
+        "text": "楽観的な\n友だちに\n送ってあげて",
+        "sub": "自分の心のクセを\n毎日20時に心理学で解説",
+        "say": "楽観的な友だちに、送ってあげてね。"
+      }
+    ],
+    "engine": "voicevox"
+  },
+  "experiment": {
+    "id": "exp1-hook",
+    "variant": "A",
+    "closing": "share",
+    "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
+  }
+}
