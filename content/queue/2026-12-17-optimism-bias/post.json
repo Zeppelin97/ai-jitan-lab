@@ -105,7 +105,8 @@
         "say": "楽観的な友だちに、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 28.3
   },
   "experiment": {
     "id": "exp1-hook",
