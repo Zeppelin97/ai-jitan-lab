@@ -71,7 +71,7 @@
     "status": "approved",
     "notes": "2026-12-18 朝の報告でCEOが作成・審査（daily-run のAI工程が41回連続で異常終了し、キュー0本のため）。Kross et al.（2013, PLoS ONE 8(8), e69841）の全文を NCBI の公式 API（E-utilities, PMC3743827）で取得して照合：Eighty-two people（M age = 19.52 → 『平均約20歳』、53 females）、Ann Arbor, Michigan で募集・University of Michigan（→『アメリカ・ミシガン大学』）、『text-messaged people five times per day for two-weeks』→『2週間・1日5回』『14日』。『the more people used Facebook the worse they subsequently felt』（B = .08, p < .0001）→『多く使った人ほど次に聞かれたときの気分が悪くなっていた』。『the more their life satisfaction levels declined over time』（β = −.124, p = .02）→『生活の満足度も下がった』。調整変数（友だちの数・Facebook上の支え・抑うつ症状・さびしさ・性別・自己肯定感・利用動機）との交互作用はすべて有意でない（ps > .16）→『友だちの数・性別・自己肯定感・さびしさなどによる違いは見られなかった』（抑うつは精神面の話題を避けるため列挙しない）。『direct social interaction … predicted increases (not decreases) in affective well-being』→『直接話した量が多いほど次の気分は良かった』。研究は Facebook が対象のため、スライドの『SNS』は表紙・本文の分かりやすさのための言い換えとし、キャプションで Facebook の研究であることと『ほかの SNS・年代でも同じかは今後の課題』（論文の Future research の記述）を明記。記録の時間差分析で実験ではないため、因果は主張せず『原因を確かめたものではない』と明記。誇張（証明・必ず・全員）なし。『誰にでも起こりうる』は調整変数で差がなかったことの言い換えで、断定ではない。診断・レッテル貼りなし、SNS利用者を見下す表現なし。メンタル不調は扱わない。文字のみで他者の画像なし（Facebook は名称の記載のみ、ロゴ不使用）。PRなし。AI生成の写実画像なし。body は各90字以内・1行17字以内（最長『SNSを多く使った人ほど』『2週間で多く使った人ほど』12字）、data の label は1行15字以内（最長『気分とSNSの量を記録』11字）、big は『14日』3字、表紙 title とリール hook は1行7字以内（最長『気分が下がる』6字）、ハッシュタグ5個。直近は職場（12/16）・認知バイアス（12/17）のため人間関係。過去の人間関係の投稿（会話・好かれ方・つながりと寿命）とは研究者・題材（SNSの使用と気分）が別。型は A→B→C の順で B（共通点型）。"
   },
-  "status": "ready",
+  "status": "published",
   "reel": {
     "scenes": [
       {
@@ -118,5 +118,10 @@
     "variant": "B",
     "closing": "share",
     "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
+  },
+  "published": {
+    "media_id": "18433096033156808",
+    "at": "2026-12-18T20:07:22.178497+09:00",
+    "permalink": "https://www.instagram.com/reel/DhFm5gUPRMr/"
   }
 }
