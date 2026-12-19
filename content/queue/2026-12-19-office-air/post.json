@@ -65,7 +65,7 @@
     "status": "approved",
     "notes": "2026-12-19 朝の報告でCEOが作成・審査（daily-run のAI工程が43回連続で異常終了し、キュー0本のため）。Allen et al.（2016, Environmental Health Perspectives 124(6), 805–812, パブリックドメイン）の全文を NCBI の公式 API（E-utilities, PMC4892924）で取得して照合：『Twenty-four professional-grade employees (architects, designers, programmers, engineers, creative marketing professionals, managers)』『6 full work days (0900–1700 hours)』『blinded to test conditions』『participants and cognitive function analysts blinded』→『本人も採点者も知らない』。テストは Strategic Management Simulation（1.5時間・管理職向けの判断力テスト）。『cognitive scores were 61% higher on the Green building day and 101% higher on the two Green+ building days than on the Conventional building day (p < 0.0001)』→『約2倍（101%高い）』『61%高い』。Green＝低VOC・外気20cfm/人、Green+＝低VOC・外気40cfm/人、Conventional＝高VOC（給気口にVOC源を設置）・20cfm/人 →『VOCが少なく外の空気を多く入れた日』。『a 400-ppm increase in CO2 was associated with a 21% decrease in a typical participant’s cognitive scores』→『400ppm上がるごとに平均約21%下がる（関係）』と相関として記述。所属は Harvard T.H. Chan School of Public Health ほか（→『ハーバード大学などの研究チーム』）。資金は United Technologies の寄付、同社は『not involved in the data collection, data analysis』→キャプションに明記。限界（24人・1施設・テストの点で実際の仕事の成果ではない）をスライドとキャプションに明記。誇張（証明・必ず・仕事の成果が2倍）なし、『判断力が2倍』ではなく『判断テストの点が約2倍』と表記。対処法（窓を開ける・部屋を出る）は研究で直接試していないため『研究をもとにした提案』と明記。診断・レッテル貼りなし、個人・職業への攻撃なし、メンタル不調は扱わない。文字のみで他者の画像なし。PRなし。AI生成の写実画像なし。body は各90字以内・1行17字以内、data の label は1行15字以内、big は2字、表紙 title とリール hook は1行7字以内（最長『判断の点が』5字）、ハッシュタグ5個。直近は人間関係（12/18）・認知バイアス（12/17）のため職場。過去の職場の投稿（休憩・在宅・中断・歩行など）とは研究者・主張が別。型は A→B→C の順で C（意外な数字型）。"
   },
-  "status": "ready",
+  "status": "published",
   "reel": {
     "scenes": [
       {
@@ -114,8 +114,8 @@
     "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
   },
   "published": {
-    "media_id": null,
-    "at": null,
-    "permalink": null
+    "media_id": "18154332172483003",
+    "at": "2026-12-19T20:06:24.542164+09:00",
+    "permalink": "https://www.instagram.com/reel/DhILleRgAbr/"
   }
 }
