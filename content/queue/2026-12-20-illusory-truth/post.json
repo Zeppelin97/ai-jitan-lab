@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-20-illusory-truth",
+  "scheduled_for": "2026-12-20",
+  "format": "reel",
+  "pillar": "自分の心のクセ（認知バイアス）",
+  "keyword": "うわさ 信じてしまう 心理 くり返し",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "なぜ何度も\n聞くと信じる？",
+      "subtitle": "くり返しのワナ"
+    },
+    {
+      "type": "body",
+      "heading": "いつの間にか信じてる？",
+      "body": "根拠のない話でも\n何度も耳にすると\n「本当かも」と\n思えてくる。\nこれを調べた研究を\nまとめた分析があります。"
+    },
+    {
+      "type": "data",
+      "heading": "くり返すほど",
+      "big": "182",
+      "label": "の研究をまとめると\nくり返し見た文は\n本当らしく感じやすい",
+      "note": "Ye et al., 2026"
+    },
+    {
+      "type": "body",
+      "heading": "どんな分析？",
+      "body": "1977〜2025年の\n182研究・約3万1千人を分析。\n一度見た文と初めての文で\n本当らしさを比べると\n見た文のほうが高かった。\n効果の大きさは小さめ。",
+      "note": "Ye et al., 2026"
+    },
+    {
+      "type": "body",
+      "heading": "最初の一回がカギ",
+      "body": "最初に見たとき\n本当かどうか考えた場合は\nはっきりした差が出なかった。\n一方「ウソもある」と\n注意するだけでは\n減らなかった。",
+      "note": "Ye et al., 2026"
+    },
+    {
+      "type": "body",
+      "heading": "対処法\n初めて見たら確かめる",
+      "body": "何度も見る話ほど\n信じやすくなるかも。\n初めて見たときに\n「これ本当？」と\n一度考えるクセを。",
+      "note": "研究をもとにした提案"
+    },
+    {
+      "type": "cta",
+      "title": "SNSをよく見る\n友だちに\n送ってね",
+      "body": "当てはまる人に送ってね\n毎日20時に心理学で解説中"
+    }
+  ],
+  "caption": "なぜ何度も聞いた話を「本当だ」と思ってしまうのか？ 「真実性の錯覚」を心理学の研究で解説。\n\nフランスのパリ・シテ大学などの研究チームは、1977〜2025年に発表された182の研究（参加者は合わせて31,184人）をまとめて分析しました。多くの実験では、本当かどうか分かりにくい文を一度見せ、あとで初めての文と混ぜて「どれくらい本当だと思うか」を聞きます。その結果、一度見た文のほうが本当らしく感じられる傾向がはっきり確認されました。ただし、発表の偏りを補正した効果の大きさは「小さめ」です（Ye et al., 2026）。\n\nまた、最初に見たときに「本当かどうか」を判断してもらった実験では、はっきりした効果は見られませんでした。一方、事前に「ウソの文もある」と注意するだけでは効果は減りませんでした。最初に考える効果は、あとで判断するまでの間が短いときに主に見られ、2日ほどで薄れるという研究もあります。実験の多くは実験室で見せた短い文を使ったもので、方法もさまざまです。\n\n「初めて見たときに、これ本当？と考える」は研究をもとにした提案です。\n\nSNSをよく見る友だちに送ってね。保存して見返してね。",
+  "hashtags": [
+    "#心理学",
+    "#認知バイアス",
+    "#うわさ",
+    "#思い込み",
+    "#心理学で解説"
+  ],
+  "alt_text": "なぜ何度も聞くと信じてしまうのかを研究で解説。1977〜2025年の182研究・約3万1千人をまとめた分析で、一度見た文は初めての文より本当らしく感じられる傾向が確認された（効果は小さめ）。最初に見たときに本当かどうかを考えた場合ははっきりした差が見られず、事前の注意だけでは減らなかった（Ye et al., 2026）。対処法は初めて見たときに「これ本当？」と一度考えること。",
+  "sources": [
+    "Ye, S., Attali, D., Ghazi, M., Cachia, A., Cassotti, M., & Borst, G. (2026). Systematic review and meta-analysis of the evidence for an illusory truth effect and its determinants. Nature Communications, 17, 3270. https://doi.org/10.1038/s41467-026-70041-x",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13066098/"
+  ],
+  "is_pr": false,
+  "ai_label_required": false,
+  "compliance": {
+    "status": "approved",
+    "notes": "2026-12-20 朝の報告でCEOが作成・審査（daily-run のAI工程が44回連続で異常終了し、キュー0本のため）。NCBI の公式 API（eutils）は今朝は名前解決できず接続不可だったため、Europe PMC の公式 REST API（fullTextXML）で Ye et al.（2026, Nat Commun 17:3270, CC BY 4.0, PMC13066098）の全文を取得して照合：『meta-analysis on 182 studies and 366 effect sizes (N = 31,184 participants) published from 1977 to 2025』→『1977〜2025年の182研究・31,184人（約3万1千人）』。『After correcting for small-study effects, we observe a small illusory truth effect (g = 0.37 …)』『robust evidence that repetition increases the perceived truth』→『傾向がはっきり確認された・効果の大きさは小さめ』（g の数値は一般向けに出さず『小さめ』と明記）。『When participants were asked for a truth judgment during the exposure phase (g = 0.10, 95% CI [−0.03, 0.23]) … consistently reduced compared to irrelevant tasks (g = 0.42) … or passive processing (g = 0.47)』→『最初に本当かどうか考えた場合ははっきりした差が出なかった』（信頼区間が0をまたぐため『消えた』とは書かない）。『Providing a truth warning did not moderate the illusory truth effect at either phase』→『注意するだけでは減らなかった』。『This attenuation … emerging primarily when the test phase follows shortly after exposure and dissipating after approximately two days』（論文が引用する先行研究の結果）→キャプションに『2日ほどで薄れるという研究もある』と明記。著者所属『Université Paris Cité』→『パリ・シテ大学などの研究チーム』。限界（方法のばらつき・発表の偏りの補正）をキャプションに明記。誇張（証明・必ず・全員）なし、182研究すべてで効果が出たとは書かず『まとめると』とした。診断・レッテル貼りなし、メンタル不調は扱わない、政治・陰謀論の具体例は出さない。文字のみで他者の画像なし。PRなし。AI生成の写実画像なし。body は各90字以内・1行17字以内、data の label は1行15字以内、big は3字、表紙 title とリール hook は1行7字以内（『なぜ何度も』5字・『聞くと信じる？』7字）、ハッシュタグ5個。直近は認知バイアス（12/17）・人間関係（12/18）・職場（12/19）のため認知バイアス。過去の認知バイアスの投稿（楽観バイアス・偏りの盲点・選択盲など）とは研究者・主張が別。型は A→B→C の順で A（なぜ型）。"
+  },
+  "status": "ready",
+  "reel": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "なぜ何度も\n聞くと信じる？",
+        "chip": "くり返しのワナ",
+        "say": "なぜ人は、何度も聞いた話を、本当だと思ってしまうのか。"
+      },
+      {
+        "kind": "data",
+        "heading": "まとめた研究は",
+        "count_to": 182,
+        "suffix": "件",
+        "text": "くり返し見た文は\n本当らしく\n感じやすい",
+        "note": "Ye et al., 2026",
+        "say": "182件の研究、約3万1千人をまとめた分析で、一度見た文は、初めての文より本当らしく感じやすいことが分かりました。効果は小さめです。"
+      },
+      {
+        "kind": "text",
+        "heading": "最初の一回がカギ",
+        "text": "見たときに\n本当か考えると\n差が出なかった",
+        "note": "Ye et al., 2026",
+        "say": "ただし、最初に見たときに本当かどうかを考えた場合は、はっきりした差が出ませんでした。注意されるだけでは減りませんでした。"
+      },
+      {
+        "kind": "text",
+        "heading": "対処法",
+        "text": "初めて見たら\n「本当？」と\n考える",
+        "note": "研究をもとにした提案",
+        "say": "初めて見た話は、一度、これ本当？と考えてみましょう。"
+      },
+      {
+        "kind": "cta",
+        "text": "SNSをよく見る\n友だちに\n送ってあげて",
+        "sub": "自分の心のクセを\n毎日20時に心理学で解説",
+        "say": "SNSをよく見る友だちに、送ってあげてね。"
+      }
+    ],
+    "engine": "voicevox"
+  },
+  "experiment": {
+    "id": "exp1-hook",
+    "variant": "A",
+    "closing": "share",
+    "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
+  },
+  "published": {
+    "media_id": null,
+    "at": null,
+    "permalink": null
+  }
+}
