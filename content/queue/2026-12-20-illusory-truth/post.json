@@ -104,7 +104,8 @@
         "say": "SNSをよく見る友だちに、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 30.9
   },
   "experiment": {
     "id": "exp1-hook",
