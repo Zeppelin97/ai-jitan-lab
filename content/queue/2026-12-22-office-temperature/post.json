@@ -65,7 +65,7 @@
     "status": "approved",
     "notes": "2026-12-22 朝の報告でCEOが作成・審査（daily-run のAI工程が48回連続で異常終了し、キュー0本のため）。Chang & Kajackaite（2019, PLoS ONE 14(5), e0216362, CC BY 4.0）の全文を NCBI の公式 API（E-utilities, PMC6530830）で取得して照合：『543 students in Berlin』、1人は質問票未完了で除外し分析は542人・『41.14% were female』、『varying the temperature from 16.19 to 32.57°C between sessions』『temperature was randomly assigned across sessions』『24 sessions』『session lasted one hour』→『542人・24回』『約16〜33℃』『回ごとにランダム』『1時間ほど』。全体では『no statistically significant relationship』→『全員をまとめると関係ははっきりしない』。『a one-degree Celsius increase … 0.17 (1.76%) increase in the number of math questions correctly answered by women (p-value < 0.001)』→『約1.8%』。『Men submit 0.07 (0.63%) fewer correct answers … (p-value = 0.205)』→『約0.6%下がる傾向・誤差の範囲（有意でない）』。言葉の課題は女性『1.03% (p-value = 0.036)』→『約1.0%』。CRT（ひっかけ問題）は『no significant impact … for either gender』。所属は USC Marshall School of Business と WZB Berlin Social Science Center。資金提供なし・利益相反なし。限界（ベルリンの学生のみ・1時間の実験・平均の傾向）をスライドとキャプションに明記。誇張（証明・必ず・女性は全員）なし。性別を見下す・攻撃する表現なし、どちらが優れているとは書かず『快適な温度は人で違う』と中立に表現。論文の『職場の温度を現行基準より高く』という著者の提案は、学生の実験から職場へ一般化しすぎないよう採用せず、対処法（話し合い・上着やひざ掛け）は研究で直接試していないため『研究をもとにした提案』と明記。診断・レッテル貼りなし、メンタル不調は扱わない。文字のみで他者の画像なし。PRなし。AI生成の写実画像なし。body は各90字以内・1行17字以内（最長『ベルリンの大学生542人が』で数字を半角換算して収まる見込み）、data の label は1行15字以内、big は『1.8%』（半角主体で全角換算3.5字以内）、表紙 title とリール hook は1行7字以内（最長『室温1℃で』『計算の正答』5字）、ハッシュタグ5個。直近は人間関係（12/21）・認知バイアス（12/20）のため職場。過去の職場の投稿（換気・休憩・在宅など）とは研究者・主張が別（12/19 換気は空気の質、今回は温度と男女差）。型は A→B→C の順で C（意外な数字型）。"
   },
-  "status": "ready",
+  "status": "published",
   "reel": {
     "scenes": [
       {
@@ -111,5 +111,10 @@
     "variant": "C",
     "closing": "share",
     "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
+  },
+  "published": {
+    "media_id": "18120668882144010",
+    "at": "2026-12-22T20:06:51.395228+09:00",
+    "permalink": "https://www.instagram.com/reel/DhP6BSWz2vs/"
   }
 }
