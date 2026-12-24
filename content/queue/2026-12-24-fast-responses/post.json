@@ -71,7 +71,7 @@
     "status": "approved",
     "notes": "2026-12-24 朝の報告でCEOが作成・審査（daily-run のAI工程が52回連続で異常終了し、キュー0本のため）。Templeton et al.（2022, PNAS 119(4), e2116915119）の全文を NCBI の公式 API（PMC8794835）で取得して照合：『Participants (n = 66) completed 10 10-min unstructured conversations ... (322 conversations in total)』→『66人・10分間・322回』。『faster response times positively predicted reported enjoyment and social connection』（いずれも P<0.001）→『間が短い会話ほど評価が高い傾向』。『how much a person enjoys a conversation and feels connected to their partner is predicted more by how quickly their partner responds to them』→『自分の返事の速さより相手が返す速さ』。友人どうし（22人・65回）は会話の中の場面ごとの分析だけなので『間が短い場面ほど』とした。Study 3（n = 450、間を5分の1／2倍に加工）→『別の450人・間だけを短くすると、よりつながっていると受け取られた』（間を長くした条件では『つながり』の差は有意でないため、長い場合の主張はしない）。『too fast to be under conscious control』→『ごく短い間は意識して作れないとされます』。このため対処法は『速く返す』ではなく『聞くことに集中』とし、論文で検証されていない提案と明記。限界（因果は未確認、アメリカの大学生中心、対立や交渉の場面では未検証）をキャプションに明記。誇張（証明・必ず・全員）なし。返事がゆっくりな人を否定しない一文を入れ、診断・レッテル貼りなし。メンタル不調は扱わない。文字のみで他者の画像なし。PRなし。AI生成の写実画像なし。論文は CC BY-NC-ND のため図や文章は転載せず、内容を自分の言葉で要約。body は各90字以内、表紙 title とリール hook は1行7字以内、ハッシュタグ5個。直近は職場（12/22）・認知バイアス（12/23）のため人間関係。過去の人間関係の投稿（質問・会話の終わり・深い話など）とは研究者・題材（返事までの間）が別。型は A→B→C の順で B（共通点型）。"
   },
-  "status": "ready",
+  "status": "published",
   "reel": {
     "scenes": [
       {
@@ -119,5 +119,9 @@
     "closing": "share",
     "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
   },
-  "published": null
+  "published": {
+    "media_id": "18088703399722547",
+    "at": "2026-12-24T20:07:31.326237+09:00",
+    "permalink": "https://www.instagram.com/reel/DhVDrPvCl_8/"
+  }
 }
