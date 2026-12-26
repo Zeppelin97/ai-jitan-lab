@@ -103,7 +103,8 @@
         "say": "ニュースを見すぎる友だちに、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 30.2
   },
   "experiment": {
     "id": "exp1-hook",
