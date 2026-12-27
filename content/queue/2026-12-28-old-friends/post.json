@@ -102,7 +102,9 @@
         "sub": "人間関係の「なぜ？」を\n毎日20時に心理学で解説",
         "say": "久しぶりの友だちに、送ってあげてね。"
       }
-    ]
+    ],
+    "engine": "voicevox",
+    "duration_sec": 31.1
   },
   "experiment": {
     "id": "exp1-hook",
