@@ -65,7 +65,7 @@
     "status": "approved",
     "notes": "2026-12-27 朝の報告でCEOが作成・審査（daily-run のAI工程が57回連続で異常終了し、12/28分の原稿がないため）。Aknin & Sandstrom（2024, Communications Psychology 2:34, CC BY）の全文を NCBI の公式 API（PMC11332216）で取得して照合：Study 3『final sample of 453 people』『fewer than a third of participants (27.8%) reached out』、2分で文章を書き、連絡先を知り相手も喜ぶと思う人に限定 →『453人・27.8%』。表紙の『7割が止まった』は 100−27.8＝72.2% の概数（『あとで送るかも』も原文どおり『送らなかった』に含む）。Study 1（大学生401人）『The most strongly endorsed barrier was a concern that the friend may not want to hear from them』、次が気まずさ → 共通点①。Study 2（199人）『more interested in hearing from a friend ... than reaching out』→ 共通点②。Study 7（194人・3分間）『practice condition (53%) ... no-practice condition (31%)』→ 対処法。Study 4 の励ます条件は有意差なし → キャプションに明記。Study 4 では送信率36.8%と3分の1をやや超えるため、『3割に届かない』は453人の実験の結果と限定して記載。限界（欧米の参加者、送信は自己申告、険悪な別れは対象外）をキャプションに明記し、連絡を強制しない一文を入れた。年末年始の一文は提案で『かもしれません』とし、研究結果とは書いていない。送ると幸せになるという主張は、相関のみのため書いていない。誇張（証明・必ず・全員）なし。診断・レッテル貼りなし。メンタル不調は扱わない。文字のみで他者の画像なし。PRなし。AI生成の写実画像なし。body は各90字以内、表紙 title とリール hook は1行7字以内、ハッシュタグ5個。直近は職場（12/25分）・認知バイアス（12/27）のため人間関係。過去の投稿（知らない人に話しかける・頼みごと等）とは研究・題材が別。型は A→B→C の順で B（共通点型）。"
   },
-  "status": "ready",
+  "status": "published",
   "reel": {
     "scenes": [
       {
@@ -112,5 +112,9 @@
     "closing": "share",
     "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
   },
-  "published": null
+  "published": {
+    "media_id": "18109022030358540",
+    "at": "2026-12-28T20:07:13.505165+09:00",
+    "permalink": "https://www.instagram.com/reel/DhfW1eau4Bu/"
+  }
 }
