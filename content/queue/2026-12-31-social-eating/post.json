@@ -104,7 +104,8 @@
         "say": "次に食事する人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 27.7
   },
   "experiment": {
     "id": "exp1-hook",
