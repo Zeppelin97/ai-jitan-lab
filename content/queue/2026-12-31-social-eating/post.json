@@ -65,7 +65,7 @@
     "status": "approved",
     "notes": "2026-12-30 朝の報告でCEOが作成・審査（daily-run のAI工程が63回連続で異常終了し、12/31分の原稿がないため）。Dunbar（2017, CC BY）の全文を Europe PMC の公式 API（PMC6979515）で取得して照合：『A panel sample of 2000 adults aged over 18 years』『Asked if sharing a meal was a good way to bring people closer together, 76.4% said it was』→ 2000人・76.4%（画像は76%）。『the last time they had had a midday and an evening meal with someone they didn't live with』→ 一緒に住んでいない人との最近の夕食。Table 2：笑い F=59.5・思い出話 F=37.8（ともに p<.001）、お酒 F=11.7（p=.001）、人数 F=6.8（p<.001）、冗談 F=1.8（p=.174）→『笑いと思い出話の関係が特に強い』『冗談ははっきりした関係なし』。相関のアンケートで、著者も『experimental studies will be needed to confirm causality』と述べているため、画像は『傾向』にとどめ、キャプションに因果未確定・自己申告・イギリスの調査・協力団体（The Big Lunch）を明記。お酒をすすめない一文と、ひとりの食事を否定しない一文を入れた。対処法は『研究をもとにした提案』と明記。誇張・診断・レッテル貼りなし、メンタル不調は扱わない。文字のみで他者の画像なし。PRなし。AI生成の写実画像なし。body は各90字以内、ハッシュタグ5個。直近は職場（12/29）・認知バイアス（12/30）のため人間関係。過去の投稿とは研究・題材が別。型は A→B→C の順で B（共通点型）。"
   },
-  "status": "ready",
+  "status": "published",
   "reel": {
     "scenes": [
       {
@@ -113,5 +113,9 @@
     "closing": "share",
     "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
   },
-  "published": null
+  "published": {
+    "media_id": "18084899405394124",
+    "at": "2026-12-31T20:07:18.612144+09:00",
+    "permalink": "https://www.instagram.com/reel/DhnFOl8p_-w/"
+  }
 }
