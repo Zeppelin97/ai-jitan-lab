@@ -103,7 +103,9 @@
         "sub": "心のクセの「なぜ？」を\n毎日20時に心理学で解説",
         "say": "今年がんばる人に、送ってあげてね。"
       }
-    ]
+    ],
+    "engine": "voicevox",
+    "duration_sec": 28.3
   },
   "experiment": {
     "id": "exp1-hook",
