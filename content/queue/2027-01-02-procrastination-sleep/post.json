@@ -65,7 +65,7 @@
     "status": "approved",
     "notes": "2027-01-01 朝の報告でCEOが作成・審査（daily-run のAI工程の異常終了が続き、1/2分の原稿がないため）。van Eerde & Venus（2018, Frontiers in Psychology 9:2029, CC BY 4.0）の全文を Europe PMC の公式 API（PMC6225608）で取得して照合：『Seventy one full-time employees』『10 consecutive workdays』、465組の回答（回答率65%）。『of the total variance in sleep quality and procrastination 77 and 64% was at the within-person level』→後回しのばらつきの64%が同じ人の中の日ごとの差。眠りの質と翌日の後回しは負の関係（γ=-0.14, p<.01）。自制心が低い人で有意、高い人では有意でない（γ=-0.02, p=.81）→『自制心が高めの人では関係が見られませんでした』。『The full model explained 6% of the variance』→『6%ほど』とキャプションに明記。全員に当てはまる話ではない点をスライド1枚とリールの台詞の両方に入れた。全て自己申告・71人・観察研究のため、原因とは言い切れないと明記（著者は因果の向きを支持すると述べるが、控えめに記載）。所属はアムステルダム大学→『オランダの大学の研究者』。参加者の居住国は論文に明記がないため書かない。対処法は論文で検証されていないため『研究をもとにした提案』と明記。自制心は自己評価の傾向として書き、『怠け者』は自分を責める場面の描写のみで、人を分類・見下す表現なし。睡眠を扱うため専門家への相談の一文を入れた。利益相反の申告なし。誇張（証明・必ず・全員）・診断なし。文字のみで他者の画像なし。PRなし。AI生成の写実画像なし。body は各90字以内、ハッシュタグ5個。直近は人間関係（12/31）・認知バイアス（1/1）のため職場。過去の投稿と研究・題材の重複なし。型は A→B→C の順で A（なぜ型）。"
   },
-  "status": "ready",
+  "status": "published",
   "reel": {
     "scenes": [
       {
@@ -113,5 +113,9 @@
     "closing": "share",
     "note": "判定対象外の補欠（実験1の判定延期中・A→B→C の順を継続）。AI工程の停止中のため CEO が朝の報告で作成。実験1の型判定には使わない"
   },
-  "published": null
+  "published": {
+    "media_id": "18135588679698178",
+    "at": "2027-01-02T20:06:37.964580+09:00",
+    "permalink": "https://www.instagram.com/reel/DhsOvugvXLv/"
+  }
 }
