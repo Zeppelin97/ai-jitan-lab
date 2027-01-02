@@ -104,7 +104,8 @@
         "say": "安心できる人に、送ってあげてね。"
       }
     ],
-    "engine": "voicevox"
+    "engine": "voicevox",
+    "duration_sec": 27.5
   },
   "experiment": {
     "id": "exp1-hook",
